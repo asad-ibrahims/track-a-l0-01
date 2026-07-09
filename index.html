@@ -1,0 +1,1574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Open Graph / Social Media Link Preview -->
+    <meta property="og:title" content="A-L0-01: Investing vs Speculation | Premium Finance Curriculum">
+    <meta property="og:description" content="The fundamental difference that separates generational wealth builders from temporary market chasers.">
+    <meta property="og:image" content="https://i.ibb.co/LD4Cz03h/Post-1.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://i.ibb.co/LD4Cz03h/Post-1.png">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="https://i.ibb.co/bgdMtS0z/Chat-GPT-Image-Jun-21-2026-01-27-21-PM.png" type="image/png">
+    
+    <title>A-L0-01: Investing vs Speculation | Premium Finance Curriculum</title>
+    
+    <!-- Google Fonts: Handlee exclusively for the entire document -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Handlee&display=swap" rel="stylesheet">
+
+    <style>
+        /* =========================================================
+           TRACK A: DESIGN SYSTEM & THEMES (Investing & Valuation)
+           Corporate, Professional, Deep Blue, Emerald, Gold
+           ========================================================= */
+        :root {
+            /* Light Theme (Default) */
+            --bg-base: #f4f7f9;
+            --bg-surface: #ffffff;
+            --bg-surface-elevated: #ffffff;
+            --bg-glass: rgba(255, 255, 255, 0.85);
+            
+            --text-primary: #0f172a;
+            --text-secondary: #475569;
+            --text-tertiary: #64748b;
+            
+            --track-primary: #1e3a8a; /* Deep Corporate Blue */
+            --track-secondary: #3b82f6;
+            --track-accent-1: #10b981; /* Emerald */
+            --track-accent-2: #f59e0b; /* Gold */
+            
+            --border-light: #e2e8f0;
+            --border-focus: #94a3b8;
+            
+            --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.05);
+            --shadow-md: 0 4px 6px -1px rgba(15, 23, 42, 0.05), 0 2px 4px -2px rgba(15, 23, 42, 0.05);
+            --shadow-lg: 0 10px 25px -5px rgba(15, 23, 42, 0.05), 0 8px 10px -6px rgba(15, 23, 42, 0.01);
+            --shadow-glass: 0 8px 32px 0 rgba(31, 38, 135, 0.07);
+            
+            --pk-bg: #dcfce7;
+            --pk-text: #14532d;
+            --us-bg: #dbeafe;
+            --us-text: #1e3a8a;
+            
+            --error-bg: #fef2f2;
+            --error-text: #991b1b;
+            --error-border: #fca5a5;
+
+            --pro-bg: #f0fdf4;
+            --pro-text: #166534;
+            --pro-border: #86efac;
+
+            --note-bg: #fffbeb;
+            --note-text: #78350f;
+            --note-border: #fcd34d;
+            
+            --font-main: 'Handlee', cursive;
+            --font-hand: 'Handlee', cursive;
+        }
+
+        [data-theme="dark"] {
+            --bg-base: #020617; /* Deep Space Blue */
+            --bg-surface: #0f172a;
+            --bg-surface-elevated: #1e293b;
+            --bg-glass: rgba(15, 23, 42, 0.75);
+            
+            --text-primary: #f8fafc;
+            --text-secondary: #94a3b8;
+            --text-tertiary: #64748b;
+            
+            --track-primary: #3b82f6; 
+            --track-secondary: #60a5fa;
+            --track-accent-1: #34d399; 
+            --track-accent-2: #fbbf24; 
+            
+            --border-light: #334155;
+            --border-focus: #475569;
+            
+            --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+            --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.3);
+            --shadow-lg: 0 10px 25px -5px rgba(0, 0, 0, 0.4);
+            --shadow-glass: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+            
+            --pk-bg: #064e3b;
+            --pk-text: #a7f3d0;
+            --us-bg: #1e3a8a;
+            --us-text: #bfdbfe;
+            
+            --error-bg: #450a0a;
+            --error-text: #fecaca;
+            --error-border: #7f1d1d;
+
+            --pro-bg: #052e16;
+            --pro-text: #bbf7d0;
+            --pro-border: #14532d;
+
+            --note-bg: #422006;
+            --note-text: #fde68a;
+            --note-border: #b45309;
+        }
+
+        [data-theme="sepia"] {
+            --bg-base: #f4ecd8;
+            --bg-surface: #fdf6e3;
+            --bg-surface-elevated: #eee8d5;
+            --bg-glass: rgba(253, 246, 227, 0.85);
+            
+            --text-primary: #4c4528;
+            --text-secondary: #70684a;
+            --text-tertiary: #938968;
+            
+            --track-primary: #223f5b; 
+            --track-secondary: #3b6082;
+            --track-accent-1: #2f451f; 
+            --track-accent-2: #d97736; 
+            
+            --border-light: #e1d5ba;
+            --border-focus: #c2b59b;
+            
+            --shadow-sm: 0 1px 3px rgba(76, 69, 40, 0.1);
+            --shadow-md: 0 4px 6px -1px rgba(76, 69, 40, 0.1);
+            --shadow-lg: 0 10px 25px -5px rgba(76, 69, 40, 0.15);
+            --shadow-glass: 0 8px 32px 0 rgba(76, 69, 40, 0.05);
+            
+            --pk-bg: #d3e1c6;
+            --pk-text: #1b2e0f;
+            --us-bg: #c9d8e5;
+            --us-text: #122538;
+            
+            --error-bg: #eaddd9;
+            --error-text: #7a3b2e;
+            --error-border: #d4b8b2;
+
+            --pro-bg: #dce5d9;
+            --pro-text: #2c4228;
+            --pro-border: #b8c9b3;
+
+            --note-bg: #fdf6e3;
+            --note-text: #5c4a1f;
+            --note-border: #d97736;
+        }
+
+        /* =========================================================
+           BASE RESET & TYPOGRAPHY
+           ========================================================= */
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-main);
+            background-color: var(--bg-base);
+            color: var(--text-primary);
+            line-height: 1.8;
+            font-size: 1.15rem; /* Slightly larger for Handlee readability */
+            transition: background-color 0.4s ease, color 0.4s ease;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        h1, h2, h3, h4, h5 {
+            color: var(--text-primary);
+            font-weight: 700;
+            line-height: 1.3;
+            margin-top: 3rem;
+            margin-bottom: 1.25rem;
+            letter-spacing: -0.02em;
+        }
+
+        h1 { font-size: 2.75rem; margin-top: 0; letter-spacing: -0.03em; }
+        h2 { font-size: 2rem; position: relative; padding-bottom: 0.75rem; }
+        h2::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            height: 3px;
+            width: 60px;
+            background: linear-gradient(90deg, var(--track-primary), var(--track-accent-1));
+            border-radius: 2px;
+        }
+        h3 { font-size: 1.5rem; color: var(--track-primary); }
+        h4 { font-size: 1.25rem; }
+
+        p, ul, ol { margin-bottom: 1.5rem; }
+        ul, ol { padding-left: 1.75rem; }
+        li { margin-bottom: 0.75rem; }
+        
+        strong { font-weight: 700; color: var(--text-primary); }
+        em { font-style: italic; color: var(--text-secondary); }
+
+        /* =========================================================
+           PREMIUM LAYOUT & NAVIGATION
+           ========================================================= */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 70px;
+            background: var(--bg-glass);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-bottom: 1px solid var(--border-light);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 2rem;
+            z-index: 1000;
+            box-shadow: var(--shadow-glass);
+            transition: all 0.3s ease;
+        }
+
+        .nav-brand {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            font-weight: 700;
+            font-size: 1.3rem;
+            letter-spacing: -0.5px;
+            color: var(--text-primary);
+        }
+        
+        .nav-brand span {
+            background: linear-gradient(135deg, var(--track-primary), var(--track-accent-1));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .nav-controls {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .icon-btn {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-light);
+            color: var(--text-secondary);
+            padding: 0.6rem;
+            border-radius: 50%;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .icon-btn:hover { 
+            color: var(--track-primary);
+            border-color: var(--track-primary);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+        }
+        .icon-btn svg { width: 1.25rem; height: 1.25rem; fill: currentColor; }
+
+        /* Progress Bar */
+        #progress-container {
+            position: fixed;
+            top: 70px;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background-color: var(--border-light);
+            z-index: 999;
+        }
+        #progress-bar {
+            height: 100%;
+            width: 0%;
+            background: linear-gradient(90deg, var(--track-primary), var(--track-accent-1));
+            transition: width 0.1s ease;
+            border-radius: 0 2px 2px 0;
+            box-shadow: 0 0 10px var(--track-accent-1);
+        }
+
+        .app-container {
+            display: flex;
+            margin-top: 74px;
+            min-height: calc(100vh - 74px);
+            max-width: 1600px;
+            margin-left: auto;
+            margin-right: auto;
+            overflow-x: hidden;
+        }
+
+        /* Floating Sidebar */
+        .sidebar {
+            width: 320px;
+            padding: 2.5rem 2rem;
+            position: fixed;
+            top: 74px;
+            bottom: 0;
+            overflow-y: auto;
+            transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.4s ease;
+            z-index: 900;
+            left: 0;
+        }
+
+        .sidebar.collapsed {
+            transform: translateX(-100%);
+            opacity: 0;
+            pointer-events: none;
+        }
+        
+        .sidebar-content {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-light);
+            border-radius: 1rem;
+            padding: 1.5rem;
+            box-shadow: var(--shadow-md);
+        }
+
+        .sidebar h4 { margin-top: 0; font-size: 1rem; text-transform: uppercase; letter-spacing: 1px; color: var(--text-tertiary); margin-bottom: 1.5rem; font-weight: 700;}
+        .sidebar ul { list-style: none; padding: 0; margin: 0; }
+        .sidebar li { margin-bottom: 0.5rem; }
+        .sidebar a {
+            text-decoration: none;
+            color: var(--text-secondary);
+            font-size: 1.05rem;
+            display: flex;
+            align-items: center;
+            padding: 0.5rem 0.75rem;
+            border-radius: 0.5rem;
+            transition: all 0.2s;
+            border-left: 3px solid transparent;
+        }
+        .sidebar a:hover { 
+            background: var(--bg-base); 
+            color: var(--text-primary);
+        }
+        .sidebar a.active { 
+            background: var(--bg-base);
+            color: var(--track-primary); 
+            font-weight: 700; 
+            border-left-color: var(--track-primary);
+        }
+
+        .main-content {
+            flex: 1;
+            margin-left: 320px;
+            padding: 3rem 4rem 8rem 4rem;
+            max-width: 950px; /* Optimal reading width for premium content */
+            transition: margin-left 0.4s cubic-bezier(0.4, 0, 0.2, 1), max-width 0.4s ease;
+        }
+        
+        .main-content.expanded {
+            margin-left: 0;
+            max-width: 1200px;
+        }
+
+        /* =========================================================
+           HERO & METADATA
+           ========================================================= */
+        .hero-section {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-light);
+            border-radius: 1.5rem;
+            padding: 3rem;
+            margin-bottom: 4rem;
+            box-shadow: var(--shadow-lg);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-section::before {
+            content: '';
+            position: absolute;
+            right: -5%;
+            top: -10%;
+            width: 50%;
+            height: 120%;
+            background-image: 
+                linear-gradient(var(--border-light) 1px, transparent 1px),
+                linear-gradient(90deg, var(--border-light) 1px, transparent 1px);
+            background-size: 20px 20px;
+            opacity: 0.3;
+            transform: skewX(-15deg);
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .breadcrumbs {
+            font-size: 0.95rem;
+            color: var(--track-primary);
+            margin-bottom: 1.5rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .meta-badges {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-bottom: 2rem;
+            margin-top: 2rem;
+            padding-top: 2rem;
+            border-top: 1px solid var(--border-light);
+        }
+
+        .meta-item {
+            display: flex;
+            flex-direction: column;
+            gap: 0.25rem;
+        }
+        .meta-label {
+            font-size: 0.85rem;
+            color: var(--text-tertiary);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 700;
+        }
+        .meta-value {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        /* =========================================================
+           CONTENT COMPONENTS
+           ========================================================= */
+        .glass-card {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-light);
+            border-radius: 1rem;
+            padding: 2.5rem;
+            margin: 3rem 0;
+            box-shadow: var(--shadow-md);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .glass-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        /* Context Badges (US vs PK) */
+        .context-split {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+        .context-card {
+            padding: 2rem;
+            border-radius: 1rem;
+            border: 1px solid var(--border-light);
+            background: var(--bg-surface-elevated);
+        }
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            padding: 0.3rem 0.75rem;
+            border-radius: 2rem;
+            font-size: 0.85rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .badge-pk { background-color: var(--pk-bg); color: var(--pk-text); border: 1px solid rgba(22, 101, 52, 0.2); }
+        .badge-us { background-color: var(--us-bg); color: var(--us-text); border: 1px solid rgba(30, 58, 138, 0.2); }
+
+        /* Highlight Boxes */
+        .callout {
+            border-left: 4px solid;
+            padding: 2rem;
+            margin: 3rem 0;
+            border-radius: 0 1rem 1rem 0;
+            background: var(--bg-surface-elevated);
+            box-shadow: var(--shadow-sm);
+        }
+        
+        .callout-pro {
+            border-left-color: var(--track-accent-1);
+            background: var(--pro-bg);
+        }
+        .callout-pro h4 { color: var(--pro-text); margin-top: 0; display: flex; align-items: center; gap: 0.5rem;}
+        .callout-pro p { color: var(--pro-text); margin-bottom: 0; opacity: 0.9;}
+
+        .callout-mistake {
+            border-left-color: var(--error-border);
+            background: var(--error-bg);
+        }
+        .callout-mistake h4 { color: var(--error-text); margin-top: 0; display: flex; align-items: center; gap: 0.5rem;}
+        .callout-mistake p { color: var(--error-text); margin-bottom: 0; opacity: 0.9;}
+        
+        .callout-halal {
+            border-left-color: var(--note-border);
+            background: var(--note-bg);
+        }
+        .callout-halal h4 { color: var(--note-text); margin-top: 0; display: flex; align-items: center; gap: 0.5rem;}
+        .callout-halal p { color: var(--note-text); margin-bottom: 0; opacity: 0.95;}
+
+        /* Handwriting Note */
+        .handwritten-note {
+            font-size: 1.6rem;
+            line-height: 1.5;
+            background-color: var(--note-bg);
+            color: var(--note-text);
+            padding: 2rem 2.5rem;
+            margin: 4rem auto;
+            transform: rotate(-1.5deg);
+            box-shadow: 3px 4px 10px rgba(0,0,0,0.08);
+            max-width: 85%;
+            border-radius: 2px 15px 2px 15px;
+            position: relative;
+        }
+        .handwritten-note::before {
+            content: '📌 Teacher Note';
+            position: absolute;
+            top: -15px;
+            left: 20px;
+            font-family: inherit;
+            font-size: 1rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            background: var(--track-primary);
+            color: white;
+            padding: 2px 10px;
+            border-radius: 10px;
+            transform: rotate(1.5deg);
+        }
+
+        /* Data Tables */
+        .table-wrapper {
+            overflow-x: auto;
+            margin: 3rem 0;
+            border-radius: 1rem;
+            box-shadow: var(--shadow-md);
+            border: 1px solid var(--border-light);
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: var(--bg-surface);
+            text-align: left;
+        }
+        th, td { padding: 1.25rem 1.5rem; border-bottom: 1px solid var(--border-light); }
+        th { 
+            background-color: var(--bg-base); 
+            font-weight: 700; 
+            color: var(--text-secondary);
+            text-transform: uppercase;
+            font-size: 0.95rem;
+            letter-spacing: 1px;
+        }
+        tr:last-child td { border-bottom: none; }
+        tr:hover td { background-color: var(--bg-base); transition: background 0.2s; }
+
+        /* Conceptual Diagrams (CSS Only) */
+        .concept-diagram {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin: 4rem 0;
+            padding: 3rem;
+            background: var(--bg-surface);
+            border-radius: 1.5rem;
+            border: 1px solid var(--border-light);
+            box-shadow: var(--shadow-md);
+            position: relative;
+            overflow: hidden;
+        }
+        .diagram-title {
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--text-tertiary);
+            margin-bottom: 2rem;
+            font-weight: 700;
+        }
+        .node-row {
+            display: flex;
+            gap: 2rem;
+            width: 100%;
+            justify-content: center;
+            flex-wrap: wrap;
+            position: relative;
+            z-index: 2;
+        }
+        .node-card {
+            background: var(--bg-base);
+            border: 2px solid var(--track-primary);
+            padding: 1.5rem 2rem;
+            border-radius: 1rem;
+            text-align: center;
+            width: 100%;
+            max-width: 320px;
+            box-shadow: var(--shadow-sm);
+            transition: transform 0.3s;
+        }
+        .node-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-md); }
+        .node-title { font-weight: 700; font-size: 1.3rem; margin-bottom: 0.5rem; color: var(--track-primary);}
+        .node-desc { font-size: 1.05rem; color: var(--text-secondary); line-height: 1.4;}
+        
+        .flow-arrow {
+            width: 4px;
+            height: 50px;
+            background: linear-gradient(to bottom, var(--track-primary), var(--track-accent-1));
+            margin: 1rem 0;
+            position: relative;
+            border-radius: 2px;
+        }
+        .flow-arrow::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: -6px;
+            border-width: 8px 8px 0;
+            border-style: solid;
+            border-color: var(--track-accent-1) transparent transparent transparent;
+        }
+
+        /* Interactive Accordions */
+        .accordion-group {
+            margin: 3rem 0;
+        }
+        .accordion-item {
+            border: 1px solid var(--border-light);
+            border-radius: 1rem;
+            margin-bottom: 1rem;
+            background: var(--bg-surface);
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+        }
+        .accordion-btn {
+            width: 100%;
+            text-align: left;
+            padding: 1.5rem 2rem;
+            background: none;
+            border: none;
+            font-family: inherit;
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: background 0.3s;
+        }
+        .accordion-btn:hover { background: var(--bg-base); }
+        .accordion-icon {
+            font-size: 1.5rem;
+            color: var(--track-primary);
+            transition: transform 0.3s;
+        }
+        .accordion-btn.active .accordion-icon { transform: rotate(45deg); color: var(--track-accent-1); }
+        .accordion-content {
+            padding: 0 2rem;
+            max-height: 0;
+            opacity: 0;
+            overflow: hidden;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .accordion-btn.active + .accordion-content {
+            padding: 0 2rem 2rem 2rem;
+            opacity: 1;
+        }
+
+        /* Interactive Flashcards */
+        .flashcard-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+        .flashcard {
+            background-color: transparent;
+            perspective: 1000px;
+            height: 250px;
+            cursor: pointer;
+        }
+        .flashcard-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            text-align: center;
+            transition: transform 0.6s;
+            transform-style: preserve-3d;
+            border-radius: 1rem;
+            box-shadow: var(--shadow-md);
+        }
+        .flashcard.flipped .flashcard-inner { transform: rotateY(180deg); }
+        .flashcard-front, .flashcard-back {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            -webkit-backface-visibility: hidden;
+            backface-visibility: hidden;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+            border-radius: 1rem;
+            border: 1px solid var(--border-light);
+        }
+        .flashcard-front { background: var(--bg-surface); color: var(--track-primary); }
+        .flashcard-front h4 { margin: 0; font-size: 1.4rem; }
+        .flashcard-front .hint { font-size: 0.9rem; color: var(--text-tertiary); margin-top: 1rem; text-transform: uppercase; letter-spacing: 1px; }
+        .flashcard-back {
+            background: var(--track-primary);
+            color: white;
+            transform: rotateY(180deg);
+        }
+        .flashcard-back p { margin: 0; font-size: 1.15rem; line-height: 1.5; }
+
+        /* Quiz UI */
+        .quiz-section {
+            background: var(--bg-surface-elevated);
+            border: 1px solid var(--border-light);
+            border-radius: 1.5rem;
+            padding: 3rem;
+            margin: 4rem 0;
+            box-shadow: var(--shadow-lg);
+        }
+        .quiz-card { margin-bottom: 2.5rem; padding-bottom: 2.5rem; border-bottom: 1px solid var(--border-light); }
+        .quiz-card:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0;}
+        .quiz-question { font-size: 1.3rem; font-weight: 700; margin-bottom: 1.5rem; }
+        .quiz-options { display: flex; flex-direction: column; gap: 0.75rem; }
+        .quiz-option {
+            padding: 1rem 1.5rem;
+            border: 2px solid var(--border-light);
+            border-radius: 0.75rem;
+            cursor: pointer;
+            transition: all 0.2s;
+            background: var(--bg-surface);
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        .quiz-option:hover { border-color: var(--track-secondary); background: var(--bg-base); }
+        .quiz-option.selected { border-color: var(--track-primary); background: rgba(30, 58, 138, 0.05); }
+        .quiz-option.correct-ans { border-color: var(--track-accent-1); background: var(--pro-bg); color: var(--pro-text);}
+        .quiz-option.wrong-ans { border-color: var(--error-border); background: var(--error-bg); color: var(--error-text);}
+        
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            padding: 0.875rem 1.75rem;
+            font-size: 1.15rem;
+            font-weight: 700;
+            border-radius: 0.75rem;
+            border: none;
+            cursor: pointer;
+            transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+            font-family: inherit;
+        }
+        .btn-primary {
+            background: var(--track-primary);
+            color: white;
+            box-shadow: 0 4px 14px rgba(30, 58, 138, 0.3);
+        }
+        .btn-primary:hover {
+            background: var(--track-secondary);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(30, 58, 138, 0.4);
+        }
+        .btn-outline {
+            background: transparent;
+            color: var(--track-primary);
+            border: 2px solid var(--track-primary);
+        }
+        .btn-outline:hover {
+            background: var(--track-primary);
+            color: white;
+        }
+        .btn-copy {
+            background: var(--bg-base);
+            border: 1px solid var(--border-light);
+            color: var(--text-secondary);
+            padding: 0.25rem 0.5rem;
+            font-size: 0.85rem;
+            border-radius: 0.25rem;
+            cursor: pointer;
+            transition: all 0.2s;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            font-weight: 700;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.25rem;
+            vertical-align: middle;
+            margin-left: 0.5rem;
+            font-family: inherit;
+        }
+        .btn-copy:hover { color: var(--track-primary); border-color: var(--track-primary); }
+
+        /* Lesson Completion */
+        .completion-hero {
+            text-align: center;
+            padding: 5rem 2rem;
+            background: linear-gradient(135deg, var(--bg-surface), var(--bg-base));
+            border-radius: 2rem;
+            border: 2px dashed var(--border-light);
+            margin-top: 6rem;
+            position: relative;
+            overflow: hidden;
+        }
+        .badge-achievement {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--track-accent-2), #fcd34d);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 2rem auto;
+            box-shadow: 0 10px 25px rgba(245, 158, 11, 0.3);
+            color: white;
+            font-size: 2.5rem;
+        }
+
+        /* Animations */
+        .fade-in-up {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .fade-in-up.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Mobile Adjustments */
+        @media (max-width: 1024px) {
+            .sidebar { width: 280px; }
+            .main-content { margin-left: 280px; padding: 2rem; }
+            .main-content.expanded { margin-left: 0; max-width: 100%; }
+        }
+        @media (max-width: 768px) {
+            .navbar { padding: 0 1rem; }
+            .sidebar {
+                transform: translateX(-100%);
+                background: var(--bg-surface);
+                box-shadow: var(--shadow-lg);
+                padding: 1.5rem;
+                z-index: 1001;
+                opacity: 1;
+                pointer-events: auto;
+            }
+            .sidebar.open { transform: translateX(0); }
+            .sidebar.collapsed { transform: translateX(-100%); opacity: 1;}
+            .main-content { margin-left: 0; padding: 2rem 1.25rem; }
+            .main-content.expanded { margin-left: 0; }
+            h1 { font-size: 2.2rem; }
+            h2 { font-size: 1.7rem; }
+            .context-split { grid-template-columns: 1fr; gap: 1rem; }
+            .hero-section { padding: 2rem; }
+        }
+
+        #mobile-menu-btn { display: none; }
+        @media (max-width: 768px) { #mobile-menu-btn { display: flex; } }
+        
+        #desktop-menu-btn { display: flex; }
+        @media (max-width: 768px) { #desktop-menu-btn { display: none; } }
+
+        .overlay {
+            position: fixed;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(15, 23, 42, 0.6);
+            backdrop-filter: blur(4px);
+            z-index: 1000;
+            display: none;
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+        .overlay.active { display: block; opacity: 1; }
+
+    </style>
+</head>
+<body data-theme="light">
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-brand">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="color: var(--track-primary);"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            <span>Finance Curriculum</span>
+        </div>
+        <div class="nav-controls">
+            <button class="icon-btn" id="desktop-menu-btn" aria-label="Toggle Sidebar" title="Toggle Sidebar">
+                <svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </button>
+            <button class="icon-btn" id="theme-toggle" aria-label="Toggle Theme" title="Toggle Light/Dark/Sepia">
+                <!-- SVG injected by JS based on theme -->
+                <svg viewBox="0 0 24 24"><path d="M12 21a9 9 0 1 1 9-9 9 9 0 0 1-9 9zm0-16.5a7.5 7.5 0 1 0 7.5 7.5A7.5 7.5 0 0 0 12 4.5zM12 18v-3.75h3.75V12H12V8.25h-1.5V12H6.75v2.25H10.5V18z" opacity="0.8"/></svg>
+            </button>
+            <button class="icon-btn" id="font-toggle" aria-label="Toggle Font Size" title="Change Font Size">
+                <svg viewBox="0 0 24 24"><text x="50%" y="65%" dominant-baseline="middle" text-anchor="middle" font-size="16" font-family="inherit" font-weight="bold" fill="currentColor">aA</text></svg>
+            </button>
+            <button class="icon-btn" id="mobile-menu-btn" aria-label="Menu">
+                <svg viewBox="0 0 24 24"><path d="M3 12h18M3 6h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </button>
+        </div>
+    </nav>
+    <div id="progress-container">
+        <div id="progress-bar"></div>
+    </div>
+
+    <!-- Layout Wrapper -->
+    <div class="app-container">
+        <div class="overlay" id="sidebar-overlay"></div>
+        
+        <!-- Floating Sidebar / TOC -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-content">
+                <h4>Table of Contents</h4>
+                <nav id="toc">
+                    <ul>
+                        <li><a href="#intro" class="active">1. The Illusion of Profit</a></li>
+                        <li><a href="#definition">2. Deconstructing "Investment"</a></li>
+                        <li><a href="#speculation">3. The Speculation Spectrum</a></li>
+                        <li><a href="#real-financial">4. Real vs. Financial Assets</a></li>
+                        <li><a href="#asset-classes">5. The Major Asset Classes</a></li>
+                        <li><a href="#retail-trap">6. The Retail Investor Trap</a></li>
+                        <li><a href="#knowledge-check">7. Knowledge Check</a></li>
+                        <li><a href="#conclusion">8. Final Takeaways</a></li>
+                    </ul>
+                </nav>
+            </div>
+            
+            <div class="sidebar-content" style="margin-top: 1.5rem; background: var(--bg-base);">
+                <div style="font-size: 0.9rem; color: var(--text-tertiary); text-transform: uppercase; font-weight: 700; margin-bottom: 0.5rem;">Track Progress</div>
+                <div style="width: 100%; height: 8px; background: var(--border-light); border-radius: 4px; overflow: hidden; margin-bottom: 0.5rem;">
+                    <div style="width: 4%; height: 100%; background: var(--track-primary);"></div>
+                </div>
+                <div style="font-size: 1rem; font-weight: 700; color: var(--text-secondary);">Lesson 1 of 25 (4%)</div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            
+            <!-- Hero Section -->
+            <header class="hero-section fade-in-up">
+                <div class="hero-content">
+                    <div class="breadcrumbs">
+                        Track A: Investing & Valuation <span style="color:var(--text-tertiary);">/</span> Level 0 <span style="color:var(--text-tertiary);">/</span> Lesson 01
+                    </div>
+                    
+                    <h1>Investing vs Speculation</h1>
+                    <p style="font-size: 1.35rem; color: var(--text-secondary); max-width: 600px; margin-bottom: 0;">
+                        The fundamental difference that separates generational wealth builders from temporary market chasers.
+                    </p>
+
+                    <div class="meta-badges">
+                        <div class="meta-item">
+                            <span class="meta-label">Difficulty</span>
+                            <span class="meta-value">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="var(--track-accent-1)"><circle cx="12" cy="12" r="10"/></svg> Foundation
+                            </span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-label">Est. Reading Time</span>
+                            <span class="meta-value">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> 25 min
+                            </span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-label">Prerequisites</span>
+                            <span class="meta-value">None</span>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Section 1: Introduction -->
+            <section id="intro" class="fade-in-up">
+                <h2>1. The Illusion of Profit</h2>
+                <p>Welcome to the absolute foundation of your financial education. Before you can analyze a corporate balance sheet, price a derivative, or build a retirement portfolio, you must deeply understand the rules of the game you are deciding to play. <em>Aakhir hum market mein paisa daal kyun rahe hain?</em></p>
+                <p>Most people enter financial markets with a fundamental misunderstanding of what they are actually doing. Zyadatar log investing aur gambling ke farq ko samajh hi nahi paate. To illustrate this, let's look at a scenario that plays out in brokerage accounts across the globe every single day.</p>
+
+                <div class="glass-card">
+                    <h3 style="margin-top: 0; margin-bottom: 1rem;">The Tale of Two Portfolios</h3>
+                    <p>Imagine two friends, <strong>Ali</strong> and <strong>Ahmed</strong>. Both decide to allocate PKR 500,000 to the stock market on the exact same Monday morning.</p>
+                    <p><strong>Ali's Process:</strong> Ali spends three weeks researching the companies he is interested in. He downloads their annual reports, evaluates the competence of the management team, studies the macroeconomic risks, and asks himself a critical question: <em>"Kya is business ke paas koi aesa competitive advantage hai jo agle 5 se 10 saal tak tangible value create kar sakay?"</em> He builds a valuation model, realizes the stock is trading slightly below what he calculates it is intrinsically worth, and makes a calculated purchase.</p>
+                    <p><strong>Ahmed's Process:</strong> Ahmed downloads a trading app because he saw a screenshot of massive profits on social media. He buys a penny stock entirely because it is trending in a Whatsapp group. His logic is based purely on a rumor: <em>"Bhai, ye stock next week double ho jayega, mere dost ne andar ki khabar di hai."</em></p>
+                    <p>Now, let's assume a highly realistic outcome: Three months later, due to a random influx of market liquidity and social media hype, Ahmed's stock actually surges. He secures a 40% profit. Meanwhile, the broader market experiences a temporary downturn due to an interest rate hike, and Ali's carefully researched stock is currently sitting at a 5% loss.</p>
+                </div>
+
+                <p>Does this outcome mean Ahmed made a brilliant financial decision, and Ali made a terrible one?</p>
+                <p><strong>Absolutely not.</strong></p>
+
+                <p><em>Yahan ek bohat interesting haqeeqat samajhna zaroori hai.</em> Profit and good investing are not always synonymous. Sirf isliye ke aapne paisa banaya, iska matlab ye nahi ke aapka faisla sahi tha.</p>
+                
+                <p>In the short term, financial markets are heavily influenced by noise, emotion, and random chance. A person can generate extraordinary returns through pure luck—essentially gambling. Conversely, a disciplined, institutional-grade investor might face temporary drawdowns despite having perfectly sound analysis. However, as the time horizon stretches from months to years, the element of luck evaporates. Financial markets eventually, inevitably, reward process, patience, and logic over emotion and random guesswork. <em>Waqt hamesha achay process ko reward karta hai.</em></p>
+                
+                <p>Professionals judge a decision not solely by its immediate outcome, but by the <strong>quality of the process</strong> used to arrive at that decision.</p>
+            </section>
+
+            <!-- Section 2: Definition -->
+            <section id="definition" class="fade-in-up">
+                <h2>2. Deconstructing "Investment"</h2>
+                <p>Let's strip away the market noise, the ticking red and green charts, and the talking heads on financial news networks. What fundamentally constitutes an investment?</p>
+                
+                <div class="callout" style="border-left-color: var(--track-primary); background: rgba(30, 58, 138, 0.05);">
+                    <p style="font-size: 1.3rem; font-weight: 700; color: var(--track-primary); margin-bottom: 0;">
+                        An investment is the current commitment of money (or other resources) with the expectation of reaping future benefits. 
+                        <button class="btn-copy" onclick="copyText('An investment is the current commitment of money (or other resources) with the expectation of reaping future benefits.')">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg> Copy
+                        </button>
+                    </p>
+                </div>
+
+                <p>This definition from academic finance seems simple, but it contains three massive implications that dictate all financial theory. Notice the key elements: You are sacrificing something of concrete value <strong>today</strong> in exchange for an anticipated, but uncertain, reward <strong>tomorrow</strong>. <em>Aap apna aaj qurban kar rahe hain, takay aapka kal behtar ho sakay.</em></p>
+                
+                <p>For you to willingly part with your capital today, the expected future reward must be mathematically sufficient to compensate you for three specific burdens:</p>
+
+                <ol>
+                    <li><strong>The Time Value of Money (Liquidity Sacrifice):</strong> By investing, you are giving up the ability to spend that money today. You are delaying consumption. Human beings naturally prefer current consumption over future consumption. Therefore, you must be paid a "rent" for letting someone else use your money. <em>Paisa aaj istamal karne ki bajaye kal par chhorne ka muaawza.</em></li>
+                    <li><strong>The Erosion of Purchasing Power (Inflation):</strong> If inflation is running at 10% a year, and your investment returns 5% a year, you are mathematically getting poorer despite seeing the nominal numbers in your account go up. The future benefit must outpace inflation. <em>Mehengai aapke paise ki qadar (purchasing power) kha rahi hai, usko beat karna zaroori hai.</em></li>
+                    <li><strong>The Assumption of Risk:</strong> The future is unknown. The company you invest in could go bankrupt. The government issuing the bond could default. You must demand a "Risk Premium"—extra potential return above a completely safe baseline—to justify taking on the chance of losing your principal.</li>
+                </ol>
+
+                <div class="handwritten-note">
+                    The easiest way to tell the difference? Ask yourself this: Agar stock market aaj band ho jaye aur aap 5 saal tak apna asset na bech sakein... would you panic? 
+                    <br><br>
+                    If yes, you are speculating on price action. Agar aap relax hain aur asset ki cash flows (dividends, interest) collect karne mein khush hain, then you are truly investing in the underlying business.
+                </div>
+            </section>
+
+            <!-- Section 3: Speculation Spectrum -->
+            <section id="speculation" class="fade-in-up">
+                <h2>3. The Speculation Spectrum</h2>
+                <p>If investing is the calculated commitment of capital based on fundamental value, what is speculation?</p>
+                <p>Speculation is the commitment of capital based primarily on the anticipation of short-term price movements and market psychology, rather than the intrinsic cash-flow generation of the underlying asset.</p>
+                
+                <p>The speculator does not necessarily care if a company is profitable, or if it even produces a viable product. The speculator only cares about one thing: <strong>The Greater Fool Theory</strong>. This is the financial concept stating that one can make money buying overvalued assets, so long as there is a "greater fool" willing to buy it from them at an even higher price later on.</p>
+
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Dimension</th>
+                                <th>The Investor</th>
+                                <th>The Speculator</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Primary Focus</strong></td>
+                                <td>Intrinsic, fundamental value of the underlying business or asset.</td>
+                                <td>Price action, momentum, charts, and market psychology.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Time Horizon</strong></td>
+                                <td>Years to Decades. Market closures do not induce panic.</td>
+                                <td>Minutes to Months. Highly dependent on market liquidity.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Risk Management</strong></td>
+                                <td>Calculated, deeply analyzed, mitigated through diversification.</td>
+                                <td>Often embraced. High risk is accepted in pursuit of rapid returns.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Source of Return</strong></td>
+                                <td>Earnings growth, dividend yields, interest payments.</td>
+                                <td>Capital gains generated by someone else paying a higher price.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="callout-pro callout">
+                    <h4>Professional Insight: Is Speculation "Evil"?</h4>
+                    <p>In retail circles, speculation is often viewed as gambling. However, in institutional finance, speculation serves a crucial macroeconomic purpose: <strong>Liquidity</strong>. Speculators (like day traders, hedge funds, and market makers) provide continuous liquidity to the market. Because they are constantly buying and selling based on tiny price movements, they ensure that when a long-term investor eventually wants to buy or sell a large block of shares, there is someone on the other side of the trade ready to transact immediately. A market without speculators would be highly illiquid and inefficient.</p>
+                </div>
+            </section>
+
+            <!-- Section 4: Real vs Financial Assets -->
+            <section id="real-financial" class="fade-in-up">
+                <h2>4. Real Assets vs. Financial Assets</h2>
+                <p>Before we can buy stocks or bonds, we need to understand what we are actually buying. Let's look at the "balance sheet" of an entire nation. <em>Aakhir mulk ki daulat banti kahan se hai?</em></p>
+                
+                <p>The material wealth of any society is ultimately determined by the productive capacity of its economy. The goods and services its members can create. This productive capacity relies entirely on <strong>Real Assets</strong>.</p>
+
+                <div class="concept-diagram">
+                    <div class="diagram-title">The Engine of the Economy</div>
+                    
+                    <div class="node-row">
+                        <div class="node-card">
+                            <div class="node-title">Real Assets</div>
+                            <div class="node-desc">The physical and intellectual property that directly produces goods and services.<br><br><em>Examples: Land, Factories, Commercial Real Estate, Machines, Patents, Human Knowledge.</em></div>
+                        </div>
+                    </div>
+                    
+                    <div class="flow-arrow"></div>
+                    
+                    <div class="node-row">
+                        <div class="node-card">
+                            <div class="node-title">Financial Assets</div>
+                            <div class="node-desc">Legal documents representing a claim on the future income generated by Real Assets.<br><br><em>Examples: Stocks, Bonds, Bank Deposits, Derivatives.</em></div>
+                        </div>
+                    </div>
+                </div>
+
+                <p>Think of it this way: An industrial oven in a commercial bakery is a <em>real asset</em>. It literally bakes the bread that feeds people and generates revenue. A share of stock in that bakery is a <em>financial asset</em>.</p>
+                
+                <p>The physical piece of paper representing the stock share doesn't bake bread. It produces nothing on its own. It simply represents a legally binding claim on a fraction of the profits generated by that industrial oven. <em>Stock khud kuch produce nahi karta, wo sirf real asset ke profit par aapka qanooni haq (claim) hai.</em></p>
+                
+                <p><strong>Why do financial assets exist?</strong> They exist to dictate how the massive income generated by real assets is distributed among investors, and to allow companies to pool massive amounts of capital from millions of people to build real assets they could never afford alone (like building a billion-dollar semiconductor factory).</p>
+            </section>
+
+            <!-- Section 5: Asset Classes -->
+            <section id="asset-classes" class="fade-in-up">
+                <h2>5. The Major Asset Classes (With Macro & Shariah Impacts)</h2>
+                <p>When you allocate capital as an investor, you are generally choosing between three broad categories of financial assets. Let's break them down, understand how they react to the central bank's interest rates, and analyze their compliance with Islamic Jurisprudence.</p>
+
+                <div class="accordion-group">
+                    
+                    <!-- Accordion 1: Fixed Income -->
+                    <div class="accordion-item">
+                        <button class="accordion-btn">
+                            1. Fixed-Income (Debt) Securities
+                            <span class="accordion-icon">+</span>
+                        </button>
+                        <div class="accordion-content">
+                            <p style="margin-top: 1rem;">Fixed-income instruments are essentially formalized IOUs. You are acting as the bank. You lend your capital to a borrower (usually a corporation or a government). In return, the borrower signs a legal contract promising to pay you a fixed stream of income (known as a "coupon") at regular intervals, plus the return of your original principal amount at a specific maturity date.</p>
+                            
+                            <p><strong>Macro-Economic View: The Interest Rate Impact</strong><br>There is a strict inverse relationship between prevailing interest rates and existing bond prices. <em>Agar central bank interest rates barha de, toh aapke puranay bonds ki qeemat market mein gir jayegi.</em> Why? Because new bonds are now being issued at higher, more attractive rates, making your old, lower-paying bond less desirable to investors.</p>
+
+                            <div class="callout-halal callout">
+                                <h4>Islamic Finance Perspective (Halal/Haram)</h4>
+                                <p>Shariah compliance ke baaray mein dono maktab-e-fikr (schools of thought) ke azeem ulama ka mauqaf yahan bilkul wazeh hai. According to the consensus among major Islamic scholars, including <strong>Mufti Muhammad Taqi Usmani</strong> and <strong>Grand Ayatollah Ali al-Sistani</strong>, conventional bonds (like T-Bills and PIBs) involve a guaranteed, fixed return on a loan. This constitutes explicit <em>Riba</em> (Usury/Interest) and is strictly <strong>Haram</strong>. The universally accepted Islamic alternative is a <strong>Sukuk</strong>, which is not a debt obligation, but rather represents proportional ownership in a tangible, income-producing asset.</p>
+                            </div>
+                            
+                            <div class="context-split">
+                                <div class="context-card">
+                                    <span class="badge badge-us">United States</span>
+                                    <h4 style="margin-top:0;">U.S. Treasury Bills (T-Bills)</h4>
+                                    <p style="font-size: 1rem;">Short-term debt issued by the US Federal Government. In global finance, US Treasuries are considered the "Risk-Free Rate" benchmark. Because the US government controls the printing press for the world's reserve currency, the mathematical probability of them defaulting on domestic debt is considered practically zero.</p>
+                                </div>
+                                <div class="context-card">
+                                    <span class="badge badge-pk">Pakistan</span>
+                                    <h4 style="margin-top:0;">PIBs & Sukuks</h4>
+                                    <p style="font-size: 1rem;">Pakistan Investment Bonds (PIBs) are long-term conventional debt issued by the Government of Pakistan. Islamic equivalents are Sukuks (which are asset-backed to comply with Shariah). For retail investors, National Savings Schemes (NSS) provide government-backed fixed returns.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Accordion 2: Equity -->
+                    <div class="accordion-item">
+                        <button class="accordion-btn">
+                            2. Equity (Common Stock)
+                            <span class="accordion-icon">+</span>
+                        </button>
+                        <div class="accordion-content">
+                            <p style="margin-top: 1rem;">Equity represents a fractional ownership share in a corporation. When you buy equity, you are an owner, not a lender. Unlike debt, the company has zero legal obligation to pay you anything. There is no guaranteed return, and dividends are entirely at the discretion of the Board of Directors.</p>
+                            
+                            <p><strong>Macro-Economic View: The Interest Rate Impact</strong><br>High interest rates are generally a headwind (negative) for equities. <em>Jab interest rates high hotay hain, companies ke liye bank se loan lena mehnga ho jata hai,</em> reducing their expansion plans and profit margins. Furthermore, investors might pull money out of risky stocks to put into now-high-yielding, safe bonds.</p>
+
+                            <div class="callout-halal callout">
+                                <h4>Islamic Finance Perspective (Halal/Haram)</h4>
+                                <p>Investing in common stock is generally considered <strong>Halal (Permissible)</strong> by both <strong>Mufti Taqi Usmani</strong> and <strong>Ayatollah Sistani</strong>, provided they pass strict Shariah Screening criteria:<br>
+                                1. <strong>Core Business:</strong> The company must not be involved in Haram activities (e.g., conventional banking, insurance, alcohol, gambling).<br>
+                                2. <strong>Financial Ratios:</strong> Because modern companies often take loans, scholars like Mufti Taqi Usmani have laid out rules stating the company's debt-to-asset ratio must not exceed specific limits (often 37%), and interest-bearing income must be purified (given to charity). <em>Pakistan mein KMI-30 Index unhi companies ko track karta hai jo in Shariah rules par poori utarti hain.</em></p>
+                            </div>
+                            
+                            <div class="context-split">
+                                <div class="context-card">
+                                    <span class="badge badge-us">United States</span>
+                                    <h4 style="margin-top:0;">S&P 500 Index</h4>
+                                    <p style="font-size: 1rem;">Buying shares of Apple, Microsoft, or Nvidia on the NYSE or NASDAQ. The overall health of the US corporate equity market is generally tracked by the S&P 500 (an index of the 500 largest publicly traded companies).</p>
+                                </div>
+                                <div class="context-card">
+                                    <span class="badge badge-pk">Pakistan</span>
+                                    <h4 style="margin-top:0;">KSE-100 Index</h4>
+                                    <p style="font-size: 1rem;">Buying shares of Engro Corporation, Hubco, or Meezan Bank on the Pakistan Stock Exchange (PSX). The benchmark index tracking the market capitalization of the top companies is the KSE-100.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Accordion 3: Derivatives -->
+                    <div class="accordion-item">
+                        <button class="accordion-btn">
+                            3. Derivative Securities
+                            <span class="accordion-icon">+</span>
+                        </button>
+                        <div class="accordion-content">
+                            <p style="margin-top: 1rem;">Derivatives are advanced, complex financial contracts. As the name implies, they have no intrinsic value of their own; their value is <em>derived</em> from the price fluctuations of another underlying asset (such as a stock, a barrel of oil, or a currency exchange rate). Common examples include Options, Futures, and Swaps.</p>
+                            
+                            <p><strong>Macro-Economic View: The Interest Rate Impact</strong><br>Interest rates are a core variable in mathematical derivative pricing models (like the Black-Scholes model). A change in the "Risk-Free Rate" alters the cost of carrying the underlying asset, thereby immediately changing the premium (price) of options and futures contracts.</p>
+                            
+                            <div class="callout-halal callout">
+                                <h4>Islamic Finance Perspective (Halal/Haram)</h4>
+                                <p>Most conventional derivatives (such as Options and Futures) are heavily restricted or outright declared <strong>Haram</strong> by leading scholars, including both <strong>Ayatollah Sistani</strong> and <strong>Mufti Taqi Usmani</strong>. The primary issues involve <em>Gharar</em> (excessive uncertainty), the lack of <em>Qabzah</em> (physical possession of the asset before selling it), and the fact that most contracts are purely settled in cash rather than actual delivery, making the transaction closely resemble <em>Maysir</em> (gambling or betting on price movements). <em>Islam mein aesi trading jisme physical asset back na kar raha ho aur sirf qeemat ki sargarmi par shart lagai jaye, mana hai.</em></p>
+                            </div>
+
+                            <div class="callout-mistake callout" style="margin: 1.5rem 0 0 0;">
+                                <h4>Warning: The Derivatives Trap</h4>
+                                <p>Derivatives are a "Zero-Sum Game." Unlike equities, where an expanding economy allows everyone to make money simultaneously, every dollar made in a derivative contract is a dollar lost by the person on the other side of the trade. Retail traders using options are often trading directly against highly sophisticated institutional algorithms.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Section 6: Retail Trap -->
+            <section id="retail-trap" class="fade-in-up">
+                <h2>6. The Retail Investor Trap</h2>
+                <p>The academic curriculum stresses a highly specific order of operations for portfolio construction. It is a top-down approach. Sadly, 95% of retail beginners do the exact opposite, falling into a statistical trap that dooms their returns.</p>
+
+                <p>Most beginners download a brokerage app, look at a chart, and immediately jump to <strong>Security Selection</strong>—trying to figure out if they should buy Tesla or Amazon, Engro or Lucky Cement. <em>Unka pehla sawal hota hai "Konsa share khareedun?"</em></p>
+
+                <p>Professional finance teaches us that this is entirely backwards. Portfolio construction must happen in two distinct steps:</p>
+
+                <ol>
+                    <li><strong>Asset Allocation:</strong> Deciding the broad percentage split of your total portfolio across different asset classes. (e.g., 60% Equities, 30% Bonds, 10% Cash equivalents). <em>Apne sarmaye (capital) ko broad categories mein smartly divide karna.</em></li>
+                    <li><strong>Security Selection:</strong> Choosing the specific individual assets <em>within</em> those allocated buckets. (e.g., Deciding *which* specific stocks make up that 60%).</li>
+                </ol>
+
+                <div class="callout-pro callout">
+                    <h4>The 91.5% Rule (Brinson, Hood, Beebower)</h4>
+                    <p>A famous landmark study in financial journals analyzed the performance of massive pension funds. The researchers wanted to know what drove the variation in returns. Was it market timing? Was it picking the right superstar stock? <strong>No.</strong> The study concluded that over 91.5% of the variance in a portfolio's return is dictated purely by the <strong>Asset Allocation</strong> policy. Picking the right asset classes matters infinitely more than picking the right individual stock within that class.</p>
+                </div>
+
+                <p><em>Pehle foundation set karein, phir building banayein.</em> Don't start obsessing over picking the color of the walls (Security Selection) before the structural concrete (Asset Allocation) has even been poured. Agar aapka 100% paisa highly speculative micro-cap stocks mein hai, toh ek behtareen company pick karna bhi aapko severe recession se nahi bacha payega.</p>
+            </section>
+
+            <!-- Section 7: Interactive Flashcards & Quiz -->
+            <section id="knowledge-check" class="fade-in-up">
+                <h2>7. Knowledge Check</h2>
+                <p>Before advancing to the next module in Track A, verify your understanding of these foundational concepts.</p>
+
+                <h3 style="font-size: 1.3rem; margin-top: 2rem;">Interactive Flashcards (Click to flip)</h3>
+                <div class="flashcard-grid">
+                    <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                        <div class="flashcard-inner">
+                            <div class="flashcard-front">
+                                <h4>Real Asset</h4>
+                                <div class="hint">Tap for definition</div>
+                            </div>
+                            <div class="flashcard-back">
+                                <p>Assets used to produce goods and services (e.g., land, buildings, intellectual property). The true source of a nation's wealth.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                        <div class="flashcard-inner">
+                            <div class="flashcard-front">
+                                <h4>Residual Claim</h4>
+                                <div class="hint">Tap for definition</div>
+                            </div>
+                            <div class="flashcard-back">
+                                <p>The defining feature of equity. Shareholders are at the bottom of the priority ladder and have a claim on what is left over only after all debts are paid.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                        <div class="flashcard-inner">
+                            <div class="flashcard-front">
+                                <h4>Asset Allocation</h4>
+                                <div class="hint">Tap for definition</div>
+                            </div>
+                            <div class="flashcard-back">
+                                <p>The top-down decision of how to distribute capital across broad asset classes (Stocks, Bonds, Real Estate). The primary driver of portfolio risk/return.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <h3 style="font-size: 1.3rem; margin-top: 4rem;">Application Quiz</h3>
+                
+                <div class="quiz-section">
+                    <!-- Q1 -->
+                    <div class="quiz-card">
+                        <div class="quiz-question">1. In the event of a severe corporate bankruptcy, which investor has the highest legal priority to be paid from the liquidation of the company's remaining assets?</div>
+                        <div class="quiz-options" data-correct="b">
+                            <div class="quiz-option" onclick="handleQuiz(this)">A. The common stock shareholders.</div>
+                            <div class="quiz-option" onclick="handleQuiz(this)">B. The fixed-income debt holders (Bondholders).</div>
+                            <div class="quiz-option" onclick="handleQuiz(this)">C. The executive management team.</div>
+                            <div class="quiz-option" onclick="handleQuiz(this)">D. The derivative speculators holding call options.</div>
+                        </div>
+                        <div class="quiz-feedback" style="display:none; margin-top:1rem; padding:1rem; border-radius:0.5rem; font-size:1.05rem;">
+                            <strong>Correct!</strong> Bondholders are lenders. By law, debts must be settled before equity owners receive a single cent of residual value.
+                        </div>
+                    </div>
+
+                    <!-- Q2 -->
+                    <div class="quiz-card">
+                        <div class="quiz-question">2. Which of the following best describes the macroeconomic relationship between central bank interest rates and existing fixed-income bonds?</div>
+                        <div class="quiz-options" data-correct="a">
+                            <div class="quiz-option" onclick="handleQuiz(this)">A. They have an inverse relationship; as rates rise, existing bond prices fall.</div>
+                            <div class="quiz-option" onclick="handleQuiz(this)">B. They have a direct relationship; as rates rise, existing bond prices rise.</div>
+                            <div class="quiz-option" onclick="handleQuiz(this)">C. There is no relationship between the two.</div>
+                            <div class="quiz-option" onclick="handleQuiz(this)">D. Rising rates only affect equities, not fixed-income securities.</div>
+                        </div>
+                        <div class="quiz-feedback" style="display:none; margin-top:1rem; padding:1rem; border-radius:0.5rem; font-size:1.05rem;">
+                            <strong>Correct!</strong> When new bonds are issued at higher interest rates, older bonds with lower payouts become less attractive to investors, causing their market price to drop.
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 8: Conclusion -->
+            <section id="conclusion" class="fade-in-up">
+                <h2>8. Final Takeaways</h2>
+                <ul>
+                    <li><strong>Process over Outcome:</strong> Never judge an investment solely by a short-term profit. Judge it by the rigor, analysis, and risk-management of the process that led to it.</li>
+                    <li><strong>The Triangle of Sacrifice:</strong> True investing requires compensation for Time, Inflation, and Risk.</li>
+                    <li><strong>Know What You Own:</strong> Understand if you are acting as an owner (Equity), a lender (Fixed Income), or a risk-hedger (Derivatives), and understand how macroeconomic factors like interest rates impact them.</li>
+                    <li><strong>Shariah Compliance is Nuanced:</strong> While standard fixed-income and most derivatives are classified as Haram by prominent scholars (due to Riba and Gharar), equity investments can be Halal if strict business and financial screening criteria are met.</li>
+                    <li><strong>Top-Down Discipline:</strong> Asset allocation is the steering wheel of your financial ship. Security selection is just the paint job.</li>
+                </ul>
+
+                <div class="completion-hero">
+                    <div class="badge-achievement">🏆</div>
+                    <h2 style="margin-bottom: 0.5rem;">Lesson Complete</h2>
+                    <p style="color: var(--text-secondary); max-width: 500px; margin: 0 auto 2rem auto;">You have successfully completed the foundational definitions of Track A. Your progress has been updated.</p>
+                    
+                    <a href="https://asad-ibrahims.github.io/track-a-l0-02/" class="btn btn-primary" style="text-decoration: none;" onclick="alert('Progress Saved: Track A, Level 0, Lesson 01 synced to localStorage. Moving to Next Lesson...')">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                        Continue to Time Value of Money
+                    </a>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <!-- Interactive Logic -->
+    <script>
+        // --- 1. Theme Management System ---
+        const themes = ['light', 'dark', 'sepia'];
+        let currentThemeIndex = 0;
+        
+        // Icon paths for the toggle button
+        const themeIcons = {
+            light: '<svg viewBox="0 0 24 24"><path d="M12 21a9 9 0 1 1 9-9 9 9 0 0 1-9 9zm0-16.5a7.5 7.5 0 1 0 7.5 7.5A7.5 7.5 0 0 0 12 4.5zM12 18v-3.75h3.75V12H12V8.25h-1.5V12H6.75v2.25H10.5V18z" opacity="0.8"/></svg>', // Moon for dark
+            dark: '<svg viewBox="0 0 24 24"><path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1-8.313-12.454z" opacity="0.8"/></svg>', // Sun for light
+            sepia: '<svg viewBox="0 0 24 24"><path d="M4 19h16v2H4zM20 5v10c0 1.657-1.343 3-3 3H7c-1.657 0-3-1.343-3-3V5h16zm-8 10a4 4 0 1 0 0-8 4 4 0 0 0 0 8z" opacity="0.8"/></svg>' // Coffee cup for sepia
+        };
+
+        function setTheme(themeName) {
+            document.body.setAttribute('data-theme', themeName);
+            localStorage.setItem('premium_finance_theme', themeName);
+            currentThemeIndex = themes.indexOf(themeName);
+            
+            // Update Icon
+            const iconBtn = document.getElementById('theme-toggle');
+            let nextTheme = themes[(currentThemeIndex + 1) % themes.length];
+            iconBtn.innerHTML = themeIcons[nextTheme] || themeIcons.light;
+        }
+
+        // Init Theme
+        const savedTheme = localStorage.getItem('premium_finance_theme');
+        if (savedTheme && themes.includes(savedTheme)) {
+            setTheme(savedTheme);
+        } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            setTheme('dark');
+        } else {
+            setTheme('light');
+        }
+
+        document.getElementById('theme-toggle').addEventListener('click', () => {
+            let nextTheme = themes[(currentThemeIndex + 1) % themes.length];
+            setTheme(nextTheme);
+        });
+
+        // --- 2. Typography controls ---
+        let isLargeFont = false;
+        document.getElementById('font-toggle').addEventListener('click', () => {
+            isLargeFont = !isLargeFont;
+            document.body.style.fontSize = isLargeFont ? '1.3rem' : '1.15rem';
+        });
+
+        // --- 3. Scroll Progress & Sticky TOC Spy ---
+        const progressBar = document.getElementById('progress-bar');
+        const sections = document.querySelectorAll('section');
+        const navLinks = document.querySelectorAll('#toc a');
+
+        window.addEventListener('scroll', () => {
+            // Progress Bar
+            const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const scrolled = (winScroll / height) * 100;
+            progressBar.style.width = scrolled + '%';
+            
+            // TOC Spy
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                if (pageYOffset >= (sectionTop - 200)) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href').includes(current)) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // --- 4. Accordion Logic ---
+        const accordions = document.querySelectorAll('.accordion-btn');
+        accordions.forEach(acc => {
+            acc.addEventListener('click', function() {
+                // Close others
+                accordions.forEach(other => {
+                    if (other !== this && other.classList.contains('active')) {
+                        other.classList.remove('active');
+                        other.nextElementSibling.style.maxHeight = null;
+                    }
+                });
+
+                this.classList.toggle('active');
+                const content = this.nextElementSibling;
+                if (content.style.maxHeight) {
+                    content.style.maxHeight = null;
+                } else {
+                    content.style.maxHeight = content.scrollHeight + 150 + "px"; // added buffer
+                }
+            });
+        });
+
+        // --- 5. Intersection Observer for Fade-in Animations ---
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.15
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target); // Run once
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in-up').forEach(el => {
+            observer.observe(el);
+        });
+
+        // --- 6. Quiz Logic ---
+        function handleQuiz(selectedElement) {
+            const container = selectedElement.closest('.quiz-options');
+            const feedback = container.nextElementSibling;
+            const correctAns = container.getAttribute('data-correct');
+            
+            // Prevent multiple clicks
+            if (container.classList.contains('answered')) return;
+            container.classList.add('answered');
+
+            const allOptions = container.querySelectorAll('.quiz-option');
+            const selectedLetter = selectedElement.innerText.charAt(0).toLowerCase();
+
+            // Reset UI
+            allOptions.forEach(opt => opt.classList.remove('selected', 'correct-ans', 'wrong-ans'));
+
+            if (selectedLetter === correctAns) {
+                selectedElement.classList.add('correct-ans');
+                feedback.style.display = 'block';
+                feedback.style.background = 'var(--pro-bg)';
+                feedback.style.color = 'var(--pro-text)';
+                feedback.style.border = '1px solid var(--pro-border)';
+            } else {
+                selectedElement.classList.add('wrong-ans');
+                
+                // Highlight correct one
+                allOptions.forEach(opt => {
+                    if(opt.innerText.charAt(0).toLowerCase() === correctAns) {
+                        opt.classList.add('correct-ans');
+                    }
+                });
+
+                feedback.style.display = 'block';
+                feedback.style.background = 'var(--error-bg)';
+                feedback.style.color = 'var(--error-text)';
+                feedback.style.border = '1px solid var(--error-border)';
+                feedback.innerHTML = "<strong>Incorrect.</strong> Review the lesson content above regarding this concept.";
+            }
+        }
+
+        // --- 7. Copy to Clipboard ---
+        function copyText(text) {
+            navigator.clipboard.writeText(text).then(() => {
+                const btn = event.target.closest('.btn-copy');
+                const originalHTML = btn.innerHTML;
+                btn.innerHTML = '✔️ Copied!';
+                btn.style.color = 'var(--track-accent-1)';
+                btn.style.borderColor = 'var(--track-accent-1)';
+                setTimeout(() => { 
+                    btn.innerHTML = originalHTML; 
+                    btn.style.color = '';
+                    btn.style.borderColor = '';
+                }, 2000);
+            }).catch(err => console.error('Copy failed', err));
+        }
+
+        // --- 8. Sidebar Toggles (Mobile & Desktop) ---
+        const sidebar = document.getElementById('sidebar');
+        const overlay = document.getElementById('sidebar-overlay');
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const desktopMenuBtn = document.getElementById('desktop-menu-btn');
+        const mainContent = document.querySelector('.main-content');
+
+        // Mobile toggle
+        mobileMenuBtn.addEventListener('click', () => {
+            sidebar.classList.toggle('open');
+            overlay.classList.toggle('active');
+        });
+
+        // Desktop toggle
+        if (desktopMenuBtn) {
+            desktopMenuBtn.addEventListener('click', () => {
+                sidebar.classList.toggle('collapsed');
+                mainContent.classList.toggle('expanded');
+            });
+        }
+
+        overlay.addEventListener('click', () => {
+            sidebar.classList.remove('open');
+            overlay.classList.remove('active');
+        });
+
+        // Smooth scroll for TOC links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                sidebar.classList.remove('open');
+                overlay.classList.remove('active');
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+    </script>
+</body>
+</html>
